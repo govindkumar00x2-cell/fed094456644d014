@@ -1,0 +1,520 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.02,0:00:02.02,Default,,0,0,0,,[theme music playing]
+Dialogue: 0,0:00:25.46,0:00:27.94,Default,,0,0,0,,Class! Time to hand in your homework!
+Dialogue: 0,0:00:28.06,0:00:30.02,Default,,0,0,0,,What are we gonna do?\NWhat are we gonna do?
+Dialogue: 0,0:00:30.14,0:00:33.74,Default,,0,0,0,,-If we tell her the truth, she'll flip!\N-Be cool, buddy. It'll be fine.
+Dialogue: 0,0:00:37.98,0:00:39.66,Default,,0,0,0,,At least it's on time.
+Dialogue: 0,0:00:39.78,0:00:42.10,Default,,0,0,0,,I wasn't built to take this much pressure!
+Dialogue: 0,0:00:42.18,0:00:45.06,Default,,0,0,0,,Relax, man. We'll just tell her\Nwhat really happened.
+Dialogue: 0,0:00:45.14,0:00:46.10,Default,,0,0,0,,[Lucy] All right, you two.
+Dialogue: 0,0:00:46.22,0:00:47.94,Default,,0,0,0,,What's{\i1} today's {\i0}excuse?
+Dialogue: 0,0:00:48.02,0:00:51.22,Default,,0,0,0,,[clears throat] Our Dad ate our homework.
+Dialogue: 0,0:00:51.34,0:00:52.70,Default,,0,0,0,,[growling]
+Dialogue: 0,0:00:53.38,0:00:55.22,Default,,0,0,0,,Go to the guidance counselor immediately!
+Dialogue: 0,0:00:55.30,0:00:56.14,Default,,0,0,0,,But, Miss Simian--
+Dialogue: 0,0:00:56.22,0:00:58.58,Default,,0,0,0,,And don't come back until you've learned\Nhow to tell the truth!
+Dialogue: 0,0:00:59.02,0:00:59.86,Default,,0,0,0,,[both groan]
+Dialogue: 0,0:01:01.02,0:01:04.18,Default,,0,0,0,,{\an8}And this is what the inside\Nof a liar looks like.
+Dialogue: 0,0:01:04.30,0:01:05.42,Default,,0,0,0,,[both] Ew!
+Dialogue: 0,0:01:05.50,0:01:08.58,Default,,0,0,0,,Notice the dark abyss here.
+Dialogue: 0,0:01:08.70,0:01:10.90,Default,,0,0,0,,That's the corrupt soul of the liar.
+Dialogue: 0,0:01:11.02,0:01:12.90,Default,,0,0,0,,But, Mr. Small, we're not liars.
+Dialogue: 0,0:01:13.18,0:01:16.50,Default,,0,0,0,,Uh! You should tell that to the last boy\Nthat sat there and lied to me.
+Dialogue: 0,0:01:16.62,0:01:18.30,Default,,0,0,0,,He's there now.
+Dialogue: 0,0:01:18.42,0:01:19.26,Default,,0,0,0,,The prison?
+Dialogue: 0,0:01:19.38,0:01:20.46,Default,,0,0,0,,No, next to it.
+Dialogue: 0,0:01:20.58,0:01:22.70,Default,,0,0,0,,The cemetery! What happened to him?
+Dialogue: 0,0:01:22.82,0:01:24.02,Default,,0,0,0,,He just works there.
+Dialogue: 0,0:01:24.10,0:01:27.06,Default,,0,0,0,,-[both sigh]\N-Now, let me show you something.
+Dialogue: 0,0:01:30.46,0:01:32.66,Default,,0,0,0,,This is the lying hat.
+Dialogue: 0,0:01:32.74,0:01:35.54,Default,,0,0,0,,Now, watch what happens when I put it on.
+Dialogue: 0,0:01:35.94,0:01:36.94,Default,,0,0,0,,-Your mother called.\N-Oh!
+Dialogue: 0,0:01:37.02,0:01:38.74,Default,,0,0,0,,She says she hates you.
+Dialogue: 0,0:01:38.82,0:01:39.78,Default,,0,0,0,,[both gasp]
+Dialogue: 0,0:01:39.90,0:01:41.46,Default,,0,0,0,,-She does?\N-[shattering]
+Dialogue: 0,0:01:41.62,0:01:43.42,Default,,0,0,0,,I think my heart just broke.
+Dialogue: 0,0:01:43.50,0:01:45.54,Default,,0,0,0,,It's OK, kids. That was a lie.
+Dialogue: 0,0:01:45.62,0:01:46.50,Default,,0,0,0,,[both sighing]
+Dialogue: 0,0:01:46.58,0:01:50.34,Default,,0,0,0,,But, you see, that's what a lie\Nwill do, hurt your feelings.
+Dialogue: 0,0:01:50.42,0:01:52.26,Default,,0,0,0,,-She hates you.\N-Aww!
+Dialogue: 0,0:01:52.34,0:01:53.86,Default,,0,0,0,,-She loves you.\N-Yay!
+Dialogue: 0,0:01:54.02,0:01:55.10,Default,,0,0,0,,-Hates you!\N-[sighs]
+Dialogue: 0,0:01:55.18,0:01:56.14,Default,,0,0,0,,-Loves you.\N-Yay.
+Dialogue: 0,0:01:56.22,0:01:57.18,Default,,0,0,0,,Hates you. Loves you.
+Dialogue: 0,0:01:57.26,0:01:58.30,Default,,0,0,0,,Hates you. Loves you.
+Dialogue: 0,0:01:58.42,0:01:59.22,Default,,0,0,0,,Hates you. Loves you.\NHates you. Loves you.
+Dialogue: 0,0:01:59.30,0:02:00.26,Default,,0,0,0,,Hates you. Loves you.\NHates you. Loves you.
+Dialogue: 0,0:02:00.34,0:02:01.30,Default,,0,0,0,,[both panting]
+Dialogue: 0,0:02:01.42,0:02:03.02,Default,,0,0,0,,So, what have we learned today?
+Dialogue: 0,0:02:03.10,0:02:05.18,Default,,0,0,0,,Never trust a man in a hat.
+Dialogue: 0,0:02:05.30,0:02:07.06,Default,,0,0,0,,Yes, but what else?
+Dialogue: 0,0:02:07.14,0:02:08.30,Default,,0,0,0,,[both] Uh...
+Dialogue: 0,0:02:08.42,0:02:10.94,Default,,0,0,0,,Honesty is the best policy.
+Dialogue: 0,0:02:11.06,0:02:12.62,Default,,0,0,0,,-[both] Oh!\N-Say it.
+Dialogue: 0,0:02:12.74,0:02:14.34,Default,,0,0,0,,Honesty is the best policy.
+Dialogue: 0,0:02:14.46,0:02:15.86,Default,,0,0,0,,Good. And again.
+Dialogue: 0,0:02:15.98,0:02:17.74,Default,,0,0,0,,-Honesty is the best policy.\N-Honesty is the best policy.
+Dialogue: 0,0:02:17.82,0:02:19.58,Default,,0,0,0,,Honesty is the best policy.
+Dialogue: 0,0:02:19.66,0:02:21.22,Default,,0,0,0,,Honesty is the best policy.
+Dialogue: 0,0:02:21.30,0:02:22.66,Default,,0,0,0,,Honesty is the best policy...
+Dialogue: 0,0:02:22.74,0:02:23.86,Default,,0,0,0,,OK, Darwin.
+Dialogue: 0,0:02:23.94,0:02:26.54,Default,,0,0,0,,Remember, from now on,\Nwe only tell the truth.
+Dialogue: 0,0:02:26.62,0:02:27.82,Default,,0,0,0,,OK.
+Dialogue: 0,0:02:27.90,0:02:29.66,Default,,0,0,0,,-Your face is too big.\N-[gasps]
+Dialogue: 0,0:02:29.74,0:02:32.34,Default,,0,0,0,,Well, when you say "S,"\Nyour gills whistle.
+Dialogue: 0,0:02:32.42,0:02:36.46,Default,,0,0,0,,[whistling] You smell so stinky, sailors\Nsing sea shanties about your stinkyness!
+Dialogue: 0,0:02:36.58,0:02:39.10,Default,,0,0,0,,When you're asleep,\Nyour face looks like this!
+Dialogue: 0,0:02:39.18,0:02:41.58,Default,,0,0,0,,When you're awake,\Nyour face looks like this!
+Dialogue: 0,0:02:41.70,0:02:43.10,Default,,0,0,0,,You walk like a princess!
+Dialogue: 0,0:02:43.18,0:02:45.06,Default,,0,0,0,,You walk like a pigeon!
+Dialogue: 0,0:02:45.54,0:02:48.74,Default,,0,0,0,,OK. That's us covered.\NLet's bring our honesty to the world.
+Dialogue: 0,0:02:51.86,0:02:53.54,Default,,0,0,0,,You've got a mono-brow.
+Dialogue: 0,0:02:53.62,0:02:56.22,Default,,0,0,0,,You've got no hands. Just being honest.
+Dialogue: 0,0:02:56.30,0:02:57.78,Default,,0,0,0,,Your face is burnt.
+Dialogue: 0,0:02:57.86,0:03:00.02,Default,,0,0,0,,-I love you.\N-But he'll never make the first move.
+Dialogue: 0,0:03:00.62,0:03:02.86,Default,,0,0,0,,He's having a party on Friday,\Nand he didn't invite you.
+Dialogue: 0,0:03:02.98,0:03:04.38,Default,,0,0,0,,-What?\N-Sorry, man.
+Dialogue: 0,0:03:04.50,0:03:06.06,Default,,0,0,0,,You're just not cool enough.
+Dialogue: 0,0:03:06.62,0:03:10.38,Default,,0,0,0,,Woah! This one is long overdue.
+Dialogue: 0,0:03:10.46,0:03:11.74,Default,,0,0,0,,-Hey, Tina?\N-[growls]
+Dialogue: 0,0:03:11.82,0:03:14.10,Default,,0,0,0,,You smell, and it's not very ladylike.
+Dialogue: 0,0:03:14.22,0:03:15.70,Default,,0,0,0,,It's like a sweaty watch strap.
+Dialogue: 0,0:03:15.78,0:03:20.66,Default,,0,0,0,,Nah, it's more like raw chicken\Nand rancid milk in a plastic bag.
+Dialogue: 0,0:03:20.74,0:03:23.30,Default,,0,0,0,,Yeah, that's been left in the sun\Nfor a week.
+Dialogue: 0,0:03:23.38,0:03:25.50,Default,,0,0,0,,OK, now that we have\Nyour smelliness covered,
+Dialogue: 0,0:03:25.58,0:03:27.46,Default,,0,0,0,,let's move on to your personality.
+Dialogue: 0,0:03:27.58,0:03:29.02,Default,,0,0,0,,[low growling]
+Dialogue: 0,0:03:30.06,0:03:31.82,Default,,0,0,0,,-Ow!\N-Yep.
+Dialogue: 0,0:03:31.90,0:03:32.90,Default,,0,0,0,,The truth hurts.
+Dialogue: 0,0:03:32.98,0:03:36.14,Default,,0,0,0,,[Lucy mollycoddling] Oh, Nigel.
+Dialogue: 0,0:03:36.26,0:03:39.42,Default,,0,0,0,,Let's leave all this behind\Nand go and live on a desert island.
+Dialogue: 0,0:03:39.50,0:03:41.14,Default,,0,0,0,,But how would we survive?
+Dialogue: 0,0:03:41.22,0:03:43.62,Default,,0,0,0,,On fruit, water...
+Dialogue: 0,0:03:43.70,0:03:44.78,Default,,0,0,0,,and love.
+Dialogue: 0,0:03:44.86,0:03:47.02,Default,,0,0,0,,Did you ask us in here for a reason?
+Dialogue: 0,0:03:47.10,0:03:48.26,Default,,0,0,0,,Yes, of course, Watterson.
+Dialogue: 0,0:03:48.34,0:03:50.06,Default,,0,0,0,,{\an8}I've been getting a lot of complaints.
+Dialogue: 0,0:03:50.14,0:03:51.58,Default,,0,0,0,,{\an8}What on Earth's gotten into you?
+Dialogue: 0,0:03:51.70,0:03:53.94,Default,,0,0,0,,Principal Brown, can I be honest with you?
+Dialogue: 0,0:03:54.02,0:03:56.26,Default,,0,0,0,,{\an8}I... [stammers] Yes.
+Dialogue: 0,0:03:56.34,0:03:59.06,Default,,0,0,0,,I can't help thinking\Nthat your relationship with Miss Simian
+Dialogue: 0,0:03:59.14,0:04:00.98,Default,,0,0,0,,could be compromising\Nyour professionalism.
+Dialogue: 0,0:04:02.06,0:04:03.86,Default,,0,0,0,,I completely agree, Gumball.
+Dialogue: 0,0:04:03.94,0:04:06.98,Default,,0,0,0,,And, frankly, I fear my education\Nis suffering as a result.
+Dialogue: 0,0:04:07.06,0:04:11.26,Default,,0,0,0,,And besides, Principal Brown, you could do\Nso much better than that.
+Dialogue: 0,0:04:11.74,0:04:13.10,Default,,0,0,0,,{\an8}[both growling]
+Dialogue: 0,0:04:13.42,0:04:15.82,Default,,0,0,0,,OK, so you got honesty wrong.
+Dialogue: 0,0:04:15.90,0:04:17.86,Default,,0,0,0,,Perhaps we should try something else.
+Dialogue: 0,0:04:17.94,0:04:20.06,Default,,0,0,0,,I'd like you to meet a friend of mine.
+Dialogue: 0,0:04:21.94,0:04:23.62,Default,,0,0,0,,Uh, one second.
+Dialogue: 0,0:04:23.74,0:04:24.74,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:04:25.42,0:04:26.82,Default,,0,0,0,,Hello, children.
+Dialogue: 0,0:04:26.90,0:04:28.58,Default,,0,0,0,,I'm the Honesty Bear.
+Dialogue: 0,0:04:28.94,0:04:30.38,Default,,0,0,0,,OK.
+Dialogue: 0,0:04:30.66,0:04:34.54,Default,,0,0,0,,I'm here to explain that honesty's\Nnot all black and white.
+Dialogue: 0,0:04:34.62,0:04:37.86,Default,,0,0,0,,But, like my fur,\Nit's more of a gray area.
+Dialogue: 0,0:04:37.94,0:04:39.74,Default,,0,0,0,,Gray. See that? Gray fur.
+Dialogue: 0,0:04:39.82,0:04:44.42,Default,,0,0,0,,Now, there are some things that\Nare "too" honest to say out loud.
+Dialogue: 0,0:04:44.50,0:04:47.94,Default,,0,0,0,,Honesty Bear, I'm confused.\NWhat can we be honest about?
+Dialogue: 0,0:04:48.26,0:04:51.06,Default,,0,0,0,,Let me put this in a language\Nyou kids will understand,
+Dialogue: 0,0:04:51.66,0:04:52.94,Default,,0,0,0,,Hippity rap!
+Dialogue: 0,0:04:53.14,0:04:55.26,Default,,0,0,0,,♪{\i1} H-h-h-h-honesty! {\i0}♪
+Dialogue: 0,0:04:55.34,0:04:56.58,Default,,0,0,0,,[record scratch]
+Dialogue: 0,0:04:56.70,0:04:57.86,Default,,0,0,0,,♪{\i1} Honesty! {\i0}♪
+Dialogue: 0,0:04:57.94,0:04:58.90,Default,,0,0,0,,♪{\i1} Break it down! {\i0}♪
+Dialogue: 0,0:04:58.98,0:05:00.86,Default,,0,0,0,,♪{\i1} When you want to be honest{\i0}\N{\i1}Just beware {\i0}♪
+Dialogue: 0,0:05:00.94,0:05:03.22,Default,,0,0,0,,♪{\i1} Truth hurts in this{\i0}\N{\i1}Nitrogenic atmosphere {\i0}♪
+Dialogue: 0,0:05:03.34,0:05:05.38,Default,,0,0,0,,♪{\i1} You got to wake up{\i0}\N{\i1}Realize and recognize {\i0}♪
+Dialogue: 0,0:05:05.66,0:05:07.78,Default,,0,0,0,,♪{\i1} Sometimes the truth{\i0}\N{\i1}Has strategical lies {\i0}♪
+Dialogue: 0,0:05:07.90,0:05:09.90,Default,,0,0,0,,♪{\i1} But keep them lies of{\i0}\N{\i1}A manageable size {\i0}♪
+Dialogue: 0,0:05:10.18,0:05:12.02,Default,,0,0,0,,♪{\i1} Or tears will arise{\i0}\N{\i1}And hurt their eyes {\i0}♪
+Dialogue: 0,0:05:12.10,0:05:14.70,Default,,0,0,0,,♪{\i1} So before you speak{\i0}\N{\i1}It's best to remember {\i0}♪
+Dialogue: 0,0:05:14.78,0:05:16.86,Default,,0,0,0,,Each individual case will require\Na specific judgment call,
+Dialogue: 0,0:05:16.94,0:05:20.14,Default,,0,0,0,,depending on who you're talking to\Nand the context of the conversation!
+Dialogue: 0,0:05:21.62,0:05:23.38,Default,,0,0,0,,Any questions? No? Excellent!
+Dialogue: 0,0:05:23.46,0:05:25.02,Default,,0,0,0,,Goodbye.
+Dialogue: 0,0:05:25.10,0:05:25.94,Default,,0,0,0,,Mmm.
+Dialogue: 0,0:05:26.02,0:05:27.42,Default,,0,0,0,,OK, I think I got it.
+Dialogue: 0,0:05:27.50,0:05:29.10,Default,,0,0,0,,You should always tell the truth,\Nunless you have to lie,
+Dialogue: 0,0:05:29.18,0:05:30.94,Default,,0,0,0,,but if you do lie,\Nyou should tell the truth about it,
+Dialogue: 0,0:05:31.02,0:05:32.30,Default,,0,0,0,,unless you're talking to someone\Nwho's lying,
+Dialogue: 0,0:05:32.38,0:05:33.74,Default,,0,0,0,,because if they tell a lie\Nand you tell the truth,
+Dialogue: 0,0:05:33.82,0:05:35.50,Default,,0,0,0,,it'll be a lie because you were\Nlying about telling the truth,
+Dialogue: 0,0:05:35.58,0:05:38.14,Default,,0,0,0,,inside of a lie, so the whole thing's\Na lie while still being true.
+Dialogue: 0,0:05:41.82,0:05:42.90,Default,,0,0,0,,[Gumball sighs]
+Dialogue: 0,0:05:42.98,0:05:45.02,Default,,0,0,0,,Man, this "truth and honesty" thing\Nis hard.
+Dialogue: 0,0:05:45.10,0:05:46.62,Default,,0,0,0,,Has anyone seen the nurse?
+Dialogue: 0,0:05:46.70,0:05:48.86,Default,,0,0,0,,I think my head may be on fire.
+Dialogue: 0,0:05:48.94,0:05:50.54,Default,,0,0,0,,Is my head on fire?
+Dialogue: 0,0:05:50.62,0:05:52.10,Default,,0,0,0,,Um...
+Dialogue: 0,0:05:52.18,0:05:56.38,Default,,0,0,0,,Would it be a good thing or a bad thing\Nif it was on fire?
+Dialogue: 0,0:05:56.46,0:05:58.18,Default,,0,0,0,,A bad thing, of course!
+Dialogue: 0,0:05:58.90,0:05:59.90,Default,,0,0,0,,It's not on fire.
+Dialogue: 0,0:06:00.62,0:06:02.90,Default,,0,0,0,,[relieved chuckle]
+Dialogue: 0,0:06:03.10,0:06:05.74,Default,,0,0,0,,For a minute there,\NI thought my head was on fire.
+Dialogue: 0,0:06:05.82,0:06:07.30,Default,,0,0,0,,What a relief.
+Dialogue: 0,0:06:07.38,0:06:09.18,Default,,0,0,0,,So, how are things with you, Watterson?
+Dialogue: 0,0:06:09.26,0:06:13.98,Default,,0,0,0,,Uh... Yeah, not bad. You?
+Dialogue: 0,0:06:14.06,0:06:15.42,Default,,0,0,0,,Pretty good, pretty good.
+Dialogue: 0,0:06:15.54,0:06:17.34,Default,,0,0,0,,So, no more of that lying trouble, I hope?
+Dialogue: 0,0:06:17.42,0:06:19.78,Default,,0,0,0,,Uh... [fake cough]
+Dialogue: 0,0:06:19.98,0:06:21.34,Default,,0,0,0,,-No.\N-All right, then.
+Dialogue: 0,0:06:21.46,0:06:22.74,Default,,0,0,0,,Toodle-doo.
+Dialogue: 0,0:06:24.22,0:06:25.82,Default,,0,0,0,,[fire alarm blaring]
+Dialogue: 0,0:06:31.22,0:06:32.26,Default,,0,0,0,,Mmm...
+Dialogue: 0,0:06:32.50,0:06:33.74,Default,,0,0,0,,OK.
+Dialogue: 0,0:06:33.82,0:06:36.58,Default,,0,0,0,,Looks like I'm gonna have to\Nintroduce you to someone else.
+Dialogue: 0,0:06:39.02,0:06:42.42,Default,,0,0,0,,I'd like you to say hello\Nto the silence snake.
+Dialogue: 0,0:06:42.50,0:06:43.34,Default,,0,0,0,,-Hello--\N-Hello--
+Dialogue: 0,0:06:43.46,0:06:46.90,Default,,0,0,0,,-Silence!\N-[rattles]
+Dialogue: 0,0:06:48.22,0:06:50.90,Default,,0,0,0,,-Bu--\N-Silence!
+Dialogue: 0,0:06:50.98,0:06:52.26,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:06:52.86,0:06:55.62,Default,,0,0,0,,Now, I bet your tiny minds are thinking,
+Dialogue: 0,0:06:55.70,0:06:59.22,Default,,0,0,0,,"But what if there's something important\Nwe need to say?"
+Dialogue: 0,0:06:59.30,0:07:02.98,Default,,0,0,0,,Well, why don't you ask the silence snake?
+Dialogue: 0,0:07:03.06,0:07:03.90,Default,,0,0,0,,[both whimpering]
+Dialogue: 0,0:07:03.98,0:07:06.14,Default,,0,0,0,,Go on. He won't bite.
+Dialogue: 0,0:07:06.94,0:07:08.14,Default,,0,0,0,,OK...
+Dialogue: 0,0:07:08.46,0:07:09.26,Default,,0,0,0,,What--
+Dialogue: 0,0:07:09.34,0:07:11.02,Default,,0,0,0,,Silence!
+Dialogue: 0,0:07:11.10,0:07:12.50,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:07:14.02,0:07:16.42,Default,,0,0,0,,Well, it looks like my work here is done.
+Dialogue: 0,0:07:16.50,0:07:19.42,Default,,0,0,0,,[sighs] Woah, woah! [groans]
+Dialogue: 0,0:07:21.86,0:07:23.26,Default,,0,0,0,,Uh, boys?
+Dialogue: 0,0:07:23.78,0:07:25.34,Default,,0,0,0,,Can you hear me?
+Dialogue: 0,0:07:25.42,0:07:27.18,Default,,0,0,0,,Say something!
+Dialogue: 0,0:07:27.26,0:07:28.62,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:07:29.22,0:07:33.74,Default,,0,0,0,,I think my knees are digging into my back.\NYou need to help me.
+Dialogue: 0,0:07:33.82,0:07:37.02,Default,,0,0,0,,Now, there should be a little,\Ngold key on my desk.
+Dialogue: 0,0:07:37.54,0:07:39.62,Default,,0,0,0,,Oh, don't worry! I've got it here.
+Dialogue: 0,0:07:40.82,0:07:42.78,Default,,0,0,0,,Oh, gosh. Please, no!
+Dialogue: 0,0:07:42.90,0:07:44.50,Default,,0,0,0,,Oh, wait! Maybe I can just--
+Dialogue: 0,0:07:44.58,0:07:45.98,Default,,0,0,0,,-[pierces flesh, groans]\N-[both shuddering]
+Dialogue: 0,0:07:46.14,0:07:48.70,Default,,0,0,0,,OK, you need to get some help right now.\NRight now!
+Dialogue: 0,0:07:48.78,0:07:50.54,Default,,0,0,0,,[dials, rings]
+Dialogue: 0,0:07:50.78,0:07:51.86,Default,,0,0,0,,[[Doughnut Sheriff]{\i1} Elmore Police.{\i0}
+Dialogue: 0,0:07:52.02,0:07:52.86,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:53.62,0:07:55.14,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:07:56.98,0:07:58.50,Default,,0,0,0,,{\i1}Hello? Hello?{\i0}
+Dialogue: 0,0:07:59.14,0:08:01.34,Default,,0,0,0,,{\i1}I'm sick of these prank phone calls.{\i0}
+Dialogue: 0,0:08:05.10,0:08:06.10,Default,,0,0,0,,Mmm?
+Dialogue: 0,0:08:06.22,0:08:08.42,Default,,0,0,0,,-Oh, it's just not the same.\N-[door opens]
+Dialogue: 0,0:08:08.50,0:08:10.02,Default,,0,0,0,,Oh, what now?
+Dialogue: 0,0:08:10.10,0:08:12.34,Default,,0,0,0,,[muffled sounds]
+Dialogue: 0,0:08:13.78,0:08:15.26,Default,,0,0,0,,[mocking sounds]
+Dialogue: 0,0:08:15.34,0:08:16.94,Default,,0,0,0,,What's that supposed to mean?
+Dialogue: 0,0:08:18.86,0:08:20.18,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:08:20.74,0:08:22.06,Default,,0,0,0,,[straining]
+Dialogue: 0,0:08:22.66,0:08:23.86,Default,,0,0,0,,[panting]
+Dialogue: 0,0:08:25.82,0:08:26.66,Default,,0,0,0,,What?
+Dialogue: 0,0:08:26.74,0:08:28.90,Default,,0,0,0,,Miss Simian's trapped down\Nthe old abandoned well?
+Dialogue: 0,0:08:28.98,0:08:30.94,Default,,0,0,0,,I'm coming, my smoochkins!
+Dialogue: 0,0:08:31.02,0:08:32.02,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:08:32.10,0:08:34.74,Default,,0,0,0,,Elbows, don't fail me now.
+Dialogue: 0,0:08:34.82,0:08:36.34,Default,,0,0,0,,[groan]
+Dialogue: 0,0:08:36.42,0:08:40.62,Default,,0,0,0,,So, anyway, the plan is\Nto live on fruit, water, and love.
+Dialogue: 0,0:08:40.70,0:08:41.66,Default,,0,0,0,,Dude, I don't care.
+Dialogue: 0,0:08:41.74,0:08:43.42,Default,,0,0,0,,Well, go back to fixing the toilets, then!
+Dialogue: 0,0:08:43.50,0:08:44.46,Default,,0,0,0,,[muffled sounds]
+Dialogue: 0,0:08:44.54,0:08:45.78,Default,,0,0,0,,What do you want?
+Dialogue: 0,0:08:48.42,0:08:50.86,Default,,0,0,0,,What? I'm trapped down\Nthe old abandoned well?
+Dialogue: 0,0:08:50.94,0:08:52.62,Default,,0,0,0,,Oh, no! I'm coming!
+Dialogue: 0,0:08:52.70,0:08:54.14,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:08:55.50,0:08:56.98,Default,,0,0,0,,Come on, chin.
+Dialogue: 0,0:08:57.06,0:08:58.90,Default,,0,0,0,,{\an8}Don't fail me now.
+Dialogue: 0,0:09:00.94,0:09:03.26,Default,,0,0,0,,Woah, woah, woah! Slow down, little dudes.
+Dialogue: 0,0:09:03.34,0:09:04.54,Default,,0,0,0,,[muffled grunting]
+Dialogue: 0,0:09:05.38,0:09:06.22,Default,,0,0,0,,What's that?
+Dialogue: 0,0:09:06.30,0:09:07.94,Default,,0,0,0,,Mr. Small rocked back smugly on his chair,
+Dialogue: 0,0:09:08.02,0:09:09.58,Default,,0,0,0,,fell into the bottom drawer\Nof his filing cabinet,
+Dialogue: 0,0:09:09.70,0:09:12.02,Default,,0,0,0,,it locked shut, and you want to use\Nthese crowbars to break him out?
+Dialogue: 0,0:09:12.10,0:09:14.86,Default,,0,0,0,,[both gasp, content hum]
+Dialogue: 0,0:09:15.62,0:09:16.82,Default,,0,0,0,,See ya!
+Dialogue: 0,0:09:17.58,0:09:20.22,Default,,0,0,0,,[effort grunts]
+Dialogue: 0,0:09:21.50,0:09:25.10,Default,,0,0,0,,[Small] Boys, is that you?\NDo something! Anything!
+Dialogue: 0,0:09:25.18,0:09:26.62,Default,,0,0,0,,Ow!
+Dialogue: 0,0:09:26.90,0:09:30.78,Default,,0,0,0,,Well, on the plus side, I think\Nthat loosened the lock a little.
+Dialogue: 0,0:09:30.86,0:09:32.14,Default,,0,0,0,,Keep going.
+Dialogue: 0,0:09:32.22,0:09:33.38,Default,,0,0,0,,[Small groaning]
+Dialogue: 0,0:09:33.50,0:09:34.74,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:09:36.70,0:09:41.10,Default,,0,0,0,,Just a thought, but maybe you want to\Nlever the drawer open with that crowbar.
+Dialogue: 0,0:09:42.54,0:09:43.58,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:09:49.86,0:09:52.10,Default,,0,0,0,,Freeze! Police! [gasps]
+Dialogue: 0,0:09:55.58,0:09:57.78,Default,,0,0,0,,You're coming with me,\Nyou little hooligans!
+Dialogue: 0,0:09:57.86,0:09:58.98,Default,,0,0,0,,But--
+Dialogue: 0,0:09:59.06,0:10:00.70,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:10:02.22,0:10:03.38,Default,,0,0,0,,[resigned sighs]
+Dialogue: 0,0:10:05.14,0:10:07.74,Default,,0,0,0,,Why won't you talk? Talk, darn it! Talk!
+Dialogue: 0,0:10:07.82,0:10:10.94,Default,,0,0,0,,Officer, there's clearly been\Nsome kind of misunderstanding.
+Dialogue: 0,0:10:11.02,0:10:12.98,Default,,0,0,0,,Well, ma'am, looking at their rap sheet,
+Dialogue: 0,0:10:13.06,0:10:15.14,Default,,0,0,0,,it seems\Nthey are not first-time offenders.
+Dialogue: 0,0:10:15.22,0:10:19.54,Default,,0,0,0,,Multiple counts of antisocial behavior,\Nvandalizing school property
+Dialogue: 0,0:10:19.62,0:10:21.42,Default,,0,0,0,,and setting their Principal on fire.
+Dialogue: 0,0:10:21.50,0:10:26.78,Default,,0,0,0,,{\an8}And all because you lied\Nabout your father eating your homework.
+Dialogue: 0,0:10:30.02,0:10:31.14,Default,,0,0,0,,OK!
+Dialogue: 0,0:10:31.22,0:10:33.22,Default,,0,0,0,,I did it! [crying]
+Dialogue: 0,0:10:33.30,0:10:34.58,Default,,0,0,0,,Take me away!
+Dialogue: 0,0:10:35.34,0:10:36.54,Default,,0,0,0,,But why?
+Dialogue: 0,0:10:37.50,0:10:40.74,Default,,0,0,0,,I thought it was gonna make me smart!
+Dialogue: 0,0:10:40.82,0:10:43.26,Default,,0,0,0,,Well, it obviously didn't.
+Dialogue: 0,0:10:43.34,0:10:46.30,Default,,0,0,0,,So, I guess you boys didn't lie after all.
+Dialogue: 0,0:10:46.38,0:10:49.14,Default,,0,0,0,,Oh, I'm so proud of you two.
+Dialogue: 0,0:10:49.22,0:10:50.30,Default,,0,0,0,,Thanks, Mom.
+Dialogue: 0,0:10:50.42,0:10:51.86,Default,,0,0,0,,{\an8}Uh, one more thing.
+Dialogue: 0,0:10:51.94,0:10:54.62,Default,,0,0,0,,{\an8}You don't happen to know\Nwhere Mr. Small is, do you?
+Dialogue: 0,0:10:54.70,0:10:56.94,Default,,0,0,0,,The only clue we could find was this sock.
+Dialogue: 0,0:10:57.18,0:10:58.74,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:10:58.86,0:10:59.78,Default,,0,0,0,,[both] Mm-hmm.
+Dialogue: 0,0:11:00.14,0:11:02.10,Default,,0,0,0,,Oh, well. Case closed!
+Dialogue: 0,0:11:08.74,0:11:13.30,Default,,0,0,0,,[Richard crying]\NHow can you take Darwin away from us?
+Dialogue: 0,0:11:13.38,0:11:16.62,Default,,0,0,0,,Well, it seems he scored 100%\Non his aptitude test.
+Dialogue: 0,0:11:16.70,0:11:20.26,Default,,0,0,0,,This has never happened before,\Nso I had to tell the government.
+Dialogue: 0,0:11:20.34,0:11:21.26,Default,,0,0,0,,The government?
+Dialogue: 0,0:11:21.34,0:11:24.66,Default,,0,0,0,,Yes, they want to test him out,\Nstudy his brain, probe it,
+Dialogue: 0,0:11:24.74,0:11:26.90,Default,,0,0,0,,dissect it, that kind of thing.
+Dialogue: 0,0:11:26.98,0:11:28.14,Default,,0,0,0,,[squeaks]
+Dialogue: 0,0:11:28.22,0:11:31.66,Default,,0,0,0,,[man]{\i1} Please resolve the following{\i0}\N{\i1}equation using the marker pen provided.{\i0}
+Dialogue: 0,0:11:32.34,0:11:35.14,Default,,0,0,0,,{\i1}Mmm. Mmm.{\i0}
+Dialogue: 0,0:11:36.86,0:11:37.70,Default,,0,0,0,,{\i1}Hmm?{\i0}
+Dialogue: 0,0:11:37.78,0:11:41.74,Default,,0,0,0,,It's best they take him away.\NHe'd make the rest of you feel stupid.
+Dialogue: 0,0:11:41.82,0:11:43.46,Default,,0,0,0,,I guess he's got a point.
+Dialogue: 0,0:11:43.54,0:11:45.90,Default,,0,0,0,,So you put clever people in quarantine
+Dialogue: 0,0:11:45.98,0:11:49.30,Default,,0,0,0,,like they're some sort of\Ncontagious pathological disease?
+Dialogue: 0,0:11:49.38,0:11:50.34,Default,,0,0,0,,Mmm...
+Dialogue: 0,0:11:50.42,0:11:53.26,Default,,0,0,0,,Maybe there's more than\None genius in this family.
+Dialogue: 0,0:11:53.34,0:11:56.22,Default,,0,0,0,,[gasps] What I meant was...
+Dialogue: 0,0:11:56.30,0:11:58.70,Default,,0,0,0,,{\an8}[blows raspberry]
+Dialogue: 0,0:12:00.90,0:12:04.58,Default,,0,0,0,,[singing gibberish]
+Dialogue: 0,0:12:04.66,0:12:06.30,Default,,0,0,0,,[blows raspberry]
+Dialogue: 0,0:12:09.02,0:12:10.26,Default,,0,0,0,,Apparently not.
+Dialogue: 0,0:12:10.86,0:12:11.78,Default,,0,0,0,,Phew!
+Dialogue: 0,0:12:11.86,0:12:14.18,Default,,0,0,0,,What makes you think\NI'll let you take away my son?
+Dialogue: 0,0:12:14.26,0:12:17.54,Default,,0,0,0,,Well, technically, you're not his parents.\NHe's registered as a...
+Dialogue: 0,0:12:17.98,0:12:19.30,Default,,0,0,0,,Pet fish.
+Dialogue: 0,0:12:19.74,0:12:21.38,Default,,0,0,0,,Richard, what are we going to do?
+Dialogue: 0,0:12:21.46,0:12:23.34,Default,,0,0,0,,Get a new pet fish?
+Dialogue: 0,0:12:23.42,0:12:26.14,Default,,0,0,0,,I'll save you, my little fish boy.
+Dialogue: 0,0:12:28.58,0:12:31.38,Default,,0,0,0,,Mr. Watterson,\Nthat is a stationary closet.
+Dialogue: 0,0:12:34.06,0:12:36.14,Default,,0,0,0,,-Can we visit him?\N-No.
+Dialogue: 0,0:12:36.22,0:12:38.82,Default,,0,0,0,,Are you saying\Nwe'll never see Darwin again?
+Dialogue: 0,0:12:38.90,0:12:39.78,Default,,0,0,0,,Yep.
+Dialogue: 0,0:12:39.90,0:12:43.90,Default,,0,0,0,,Then I'll go with him\Nby proving I am a genius, too!
+Dialogue: 0,0:12:45.34,0:12:46.98,Default,,0,0,0,,[laughter]
+Dialogue: 0,0:12:48.54,0:12:50.86,Default,,0,0,0,,[laughter continues]
+Dialogue: 0,0:12:51.70,0:12:52.58,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:12:52.70,0:12:54.98,Default,,0,0,0,,I need to become intelligent right now!
+Dialogue: 0,0:12:55.06,0:12:57.26,Default,,0,0,0,,Quick, Gumball, to the liberray!
+Dialogue: 0,0:12:58.42,0:13:00.82,Default,,0,0,0,,The libararara!
+Dialogue: 0,0:13:00.90,0:13:02.62,Default,,0,0,0,,The... libarium?
+Dialogue: 0,0:13:02.70,0:13:04.06,Default,,0,0,0,,[crying]
+Dialogue: 0,0:13:05.18,0:13:08.10,Default,,0,0,0,,I had so much more love to give!
+Dialogue: 0,0:13:08.18,0:13:10.86,Default,,0,0,0,,[Nicole]\NNo one will ever be able to replace him.
+Dialogue: 0,0:13:10.94,0:13:12.58,Default,,0,0,0,,Hey, dudes.
+Dialogue: 0,0:13:12.66,0:13:16.46,Default,,0,0,0,,Oh, hi, Rocky. What's with the suitcase?
+Dialogue: 0,0:13:16.54,0:13:20.50,Default,,0,0,0,,Oh, I kind of got rent troubles,\Nand I don't want to stay at my parents'.
+Dialogue: 0,0:13:20.58,0:13:23.18,Default,,0,0,0,,Hey! Can I crash at your place?
+Dialogue: 0,0:13:23.26,0:13:24.62,Default,,0,0,0,,Please?
+Dialogue: 0,0:13:27.10,0:13:27.94,Default,,0,0,0,,Woah!
+Dialogue: 0,0:13:28.30,0:13:32.34,Default,,0,0,0,,Hmm. I got to find something\Nthat will make me smart.
+Dialogue: 0,0:13:32.42,0:13:33.42,Default,,0,0,0,,What do you reckon, Darwin?
+Dialogue: 0,0:13:34.70,0:13:35.66,Default,,0,0,0,,Oh...
+Dialogue: 0,0:13:38.50,0:13:40.42,Default,,0,0,0,,[male] Hey look,{\i1} Salsola collina,{\i0}
+Dialogue: 0,0:13:40.50,0:13:42.74,Default,,0,0,0,,more commonly known as Russian thistle,\Nwind witch,
+Dialogue: 0,0:13:42.82,0:13:45.26,Default,,0,0,0,,or, if you're really stupid, a tumbleweed.
+Dialogue: 0,0:13:46.30,0:13:47.86,Default,,0,0,0,,I love being smart.
+Dialogue: 0,0:13:47.94,0:13:48.90,Default,,0,0,0,,That's it!
+Dialogue: 0,0:13:48.98,0:13:51.58,Default,,0,0,0,,I need a bigger head.
+Dialogue: 0,0:13:51.66,0:13:52.50,Default,,0,0,0,,[inhales]
+Dialogue: 0,0:13:55.66,0:13:56.98,Default,,0,0,0,,Inconceivable.
+Dialogue: 0,0:13:57.10,0:14:00.26,Default,,0,0,0,,Maths will always hold\Na special place in my timetable.
+Dialogue: 0,0:14:01.54,0:14:03.70,Default,,0,0,0,,Greetings, fellow crusader of knowledge.
+Dialogue: 0,0:14:03.78,0:14:05.26,Default,,0,0,0,,What's{\i1} your {\i0}favorite subject?
+Dialogue: 0,0:14:05.70,0:14:07.86,Default,,0,0,0,,[high-pitched noise]
+Dialogue: 0,0:14:08.10,0:14:09.78,Default,,0,0,0,,Calculus?
+Dialogue: 0,0:14:09.86,0:14:11.26,Default,,0,0,0,,Trigonometry?
+Dialogue: 0,0:14:11.94,0:14:14.94,Default,,0,0,0,,-Hey, hey, come on. Spit it out.\N-[beep]
+Dialogue: 0,0:14:19.62,0:14:21.70,Default,,0,0,0,,That guy is such a gluteus maximus.
+Dialogue: 0,0:14:25.58,0:14:26.78,Default,,0,0,0,,Hey, Bobert. Whatcha doin'?
+Dialogue: 0,0:14:26.86,0:14:29.62,Default,,0,0,0,,I'm on the Internet, the largest source\Nof knowledge in the world.
+Dialogue: 0,0:14:29.70,0:14:30.82,Default,,0,0,0,,Why don't you get connected?
+Dialogue: 0,0:14:32.74,0:14:35.10,Default,,0,0,0,,Uh, hi. Hello? Is that the Internet?
+Dialogue: 0,0:14:35.18,0:14:37.70,Default,,0,0,0,,[sighs]{\i1} You need to click the icon.{\i0}
+Dialogue: 0,0:14:37.82,0:14:40.06,Default,,0,0,0,,[mocking] "You need to click the icon."
+Dialogue: 0,0:14:41.42,0:14:42.42,Default,,0,0,0,,[normal] Which one is the icon?
+Dialogue: 0,0:14:42.50,0:14:45.82,Default,,0,0,0,,Dude, it's the only thing on the screen.
+Dialogue: 0,0:14:46.58,0:14:48.06,Default,,0,0,0,,[Gumball] I knew that.
+Dialogue: 0,0:14:48.50,0:14:50.46,Default,,0,0,0,,Woah!
+Dialogue: 0,0:14:50.62,0:14:52.74,Default,,0,0,0,,[laughter]
+Dialogue: 0,0:14:53.14,0:14:55.02,Default,,0,0,0,,It's beautiful!
+Dialogue: 0,0:14:55.10,0:14:56.42,Default,,0,0,0,,I can feel it!
+Dialogue: 0,0:14:56.54,0:14:59.34,Default,,0,0,0,,-I'm totally learning something--\N-[system hangs]
+Dialogue: 0,0:15:01.10,0:15:01.98,Default,,0,0,0,,[ping]
+Dialogue: 0,0:15:02.74,0:15:05.10,Default,,0,0,0,,-[system rebooting]\N-[Gumball groaning]
+Dialogue: 0,0:15:06.26,0:15:07.78,Default,,0,0,0,,What... happened?
+Dialogue: 0,0:15:07.86,0:15:10.06,Default,,0,0,0,,Your memory could not cope. You crashed.
+Dialogue: 0,0:15:10.14,0:15:11.50,Default,,0,0,0,,I had to reboot you.
+Dialogue: 0,0:15:11.58,0:15:12.86,Default,,0,0,0,,Oh, come on!
+Dialogue: 0,0:15:12.98,0:15:15.86,Default,,0,0,0,,There's got to be something\Nin this library making people smart.
+Dialogue: 0,0:15:15.94,0:15:18.50,Default,,0,0,0,,This is such a great book!
+Dialogue: 0,0:15:18.58,0:15:21.38,Default,,0,0,0,,I'd like to borrow this book, please.
+Dialogue: 0,0:15:21.50,0:15:25.82,Default,,0,0,0,,-Book? Book, book, book! Book, book!\N-Book. Book!
+Dialogue: 0,0:15:25.90,0:15:28.38,Default,,0,0,0,,That's it! They're all watching books.
+Dialogue: 0,0:15:34.74,0:15:36.14,Default,,0,0,0,,-Hey.\N-Shh.
+Dialogue: 0,0:15:36.94,0:15:38.14,Default,,0,0,0,,-Hey.\N-Shh.
+Dialogue: 0,0:15:38.66,0:15:40.26,Default,,0,0,0,,-Hey.\N-Shh.
+Dialogue: 0,0:15:40.34,0:15:41.98,Default,,0,0,0,,I think my book is broken.
+Dialogue: 0,0:15:42.06,0:15:44.42,Default,,0,0,0,,I've been watching it for ages,\Nand I'm still not smart.
+Dialogue: 0,0:15:44.90,0:15:47.78,Default,,0,0,0,,-You don't watch books. You read them.\N-Shh.
+Dialogue: 0,0:15:47.86,0:15:49.82,Default,,0,0,0,,People are trying to work.
+Dialogue: 0,0:15:52.10,0:15:54.46,Default,,0,0,0,,OK, Brain, let's get reading.
+Dialogue: 0,0:15:54.54,0:15:55.38,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:15:55.94,0:16:01.22,Default,,0,0,0,,[grunting] "Once... upon... a... time..."
+Dialogue: 0,0:16:01.30,0:16:05.30,Default,,0,0,0,,That's it. I'm out of here!\NI've had enough. I'm off to watch TV.
+Dialogue: 0,0:16:05.38,0:16:07.30,Default,,0,0,0,,Hey! Where do you think you're going?
+Dialogue: 0,0:16:07.38,0:16:09.26,Default,,0,0,0,,I didn't sign up for this. I quit!
+Dialogue: 0,0:16:09.58,0:16:10.82,Default,,0,0,0,,You can't quit.
+Dialogue: 0,0:16:10.90,0:16:13.86,Default,,0,0,0,,There's no way I'm gonna pass a test\Nwithout a brain.
+Dialogue: 0,0:16:13.98,0:16:15.58,Default,,0,0,0,,Please. I need you.
+Dialogue: 0,0:16:15.66,0:16:18.26,Default,,0,0,0,,We'll never pass. I'm stupid.
+Dialogue: 0,0:16:18.34,0:16:22.54,Default,,0,0,0,,Then... then I'm going to make you smart,\Nlike Darwin!
+Dialogue: 0,0:16:23.30,0:16:24.50,Default,,0,0,0,,[man]{\i1} Uh, sir?{\i0}
+Dialogue: 0,0:16:24.58,0:16:28.02,Default,,0,0,0,,{\i1}You appear to have{\i0}\N{\i1}a bit of ink on your face.{\i0}
+Dialogue: 0,0:16:30.06,0:16:32.22,Default,,0,0,0,,Are you sure\Nthere's nothing else you want, honey?
+Dialogue: 0,0:16:32.30,0:16:33.34,Default,,0,0,0,,Ask for anything!
+Dialogue: 0,0:16:33.46,0:16:36.46,Default,,0,0,0,,Well, can I have two cans of soda?
+Dialogue: 0,0:16:36.54,0:16:38.46,Default,,0,0,0,,-Quick, Richard, the fridge.\N-[whoosh]
+Dialogue: 0,0:16:38.54,0:16:40.38,Default,,0,0,0,,Oh, and some jelly beans.
+Dialogue: 0,0:16:40.46,0:16:42.74,Default,,0,0,0,,-But only the yellow ones!\N-[Richard] OK!
+Dialogue: 0,0:16:44.22,0:16:47.22,Default,,0,0,0,,Uh, are you sure there's nothing else\Nto wear, Mrs. Watterson?
+Dialogue: 0,0:16:47.74,0:16:52.18,Default,,0,0,0,,Please, honey, you can call us\N"Mom" and "Dad."
+Dialogue: 0,0:16:52.26,0:16:54.26,Default,,0,0,0,,-[Brain crying]\N-[Gumball] Read it!
+Dialogue: 0,0:16:54.34,0:16:56.38,Default,,0,0,0,,-[Brain] I can't!\N-[Gumball] Read it!
+Dialogue: 0,0:16:56.46,0:16:58.98,Default,,0,0,0,,[Brain] So difficult! [bawls]\NDon't make me!
+Dialogue: 0,0:16:59.06,0:17:02.26,Default,,0,0,0,,Aren't you tired of being so useless?
+Dialogue: 0,0:17:02.34,0:17:04.98,Default,,0,0,0,,Years and years of insults and abuse.
+Dialogue: 0,0:17:05.06,0:17:06.38,Default,,0,0,0,,Remember...
+Dialogue: 0,0:17:06.94,0:17:09.50,Default,,0,0,0,,Another "F" for you, pea brain!
+Dialogue: 0,0:17:09.62,0:17:12.14,Default,,0,0,0,,-Doofus.\N-Loser!
+Dialogue: 0,0:17:12.22,0:17:13.34,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:17:13.82,0:17:15.02,Default,,0,0,0,,OK, I'm ready.
+Dialogue: 0,0:17:15.50,0:17:16.42,Default,,0,0,0,,Then prove it.
+Dialogue: 0,0:17:20.62,0:17:22.86,Default,,0,0,0,,-[groans]\N-This may take a while.
+Dialogue: 0,0:17:22.98,0:17:23.82,Default,,0,0,0,,[groans]
+Dialogue: 0,0:17:24.74,0:17:26.06,Default,,0,0,0,,[music playing]
+Dialogue: 0,0:17:26.86,0:17:29.82,Default,,0,0,0,,♪{\i1} I was a feeble-minded guy {\i0}♪
+Dialogue: 0,0:17:29.90,0:17:32.94,Default,,0,0,0,,♪{\i1} I'd slip on ice and wonder why {\i0}♪
+Dialogue: 0,0:17:33.02,0:17:36.70,Default,,0,0,0,,♪{\i1} So many obstacles were thrown my way {\i0}♪
+Dialogue: 0,0:17:36.78,0:17:40.10,Default,,0,0,0,,♪{\i1} On a downward slide each and every day {\i0}♪
+Dialogue: 0,0:17:40.18,0:17:43.06,Default,,0,0,0,,♪{\i1} But something popped inside my brain {\i0}♪
+Dialogue: 0,0:17:43.14,0:17:45.78,Default,,0,0,0,,♪{\i1} I got up to fight that fight again {\i0}♪
+Dialogue: 0,0:17:45.86,0:17:47.70,Default,,0,0,0,,♪{\i1} And I knew what to do {\i0}♪
+Dialogue: 0,0:17:47.78,0:17:52.10,Default,,0,0,0,,♪{\i1} I went through the mental pain {\i0}♪
+Dialogue: 0,0:17:52.18,0:17:54.14,Default,,0,0,0,,♪{\i1} You gotta think big {\i0}♪
+Dialogue: 0,0:17:54.22,0:17:55.74,Default,,0,0,0,,♪{\i1} Think deep {\i0}♪
+Dialogue: 0,0:17:55.82,0:17:59.18,Default,,0,0,0,,♪{\i1} Pretty soon{\i0}\N{\i1}You'll make that quantum leap {\i0}♪
+Dialogue: 0,0:17:59.26,0:18:00.54,Default,,0,0,0,,♪{\i1} Think big {\i0}♪
+Dialogue: 0,0:18:00.62,0:18:02.26,Default,,0,0,0,,♪{\i1} Think smart {\i0}♪
+Dialogue: 0,0:18:02.38,0:18:05.74,Default,,0,0,0,,♪{\i1} Make your brain your finest body part {\i0}♪
+Dialogue: 0,0:18:05.82,0:18:09.02,Default,,0,0,0,,♪{\i1} The greatest minds from yesterday {\i0}♪
+Dialogue: 0,0:18:09.10,0:18:11.94,Default,,0,0,0,,♪{\i1} Will be crushed to dust{\i0}\N{\i1}'Cause I'm on my way {\i0}♪
+Dialogue: 0,0:18:12.02,0:18:14.74,Default,,0,0,0,,♪{\i1} Think big, big {\i0}♪
+Dialogue: 0,0:18:14.82,0:18:16.38,Default,,0,0,0,,♪{\i1} You gotta think big {\i0}♪
+Dialogue: 0,0:18:23.14,0:18:24.42,Default,,0,0,0,,{\an8}Oh... [inhales]
+Dialogue: 0,0:18:26.30,0:18:27.74,Default,,0,0,0,,-[screams]\N-[mug shatters]
+Dialogue: 0,0:18:28.06,0:18:29.82,Default,,0,0,0,,I want to take the aptitude test!
+Dialogue: 0,0:18:29.94,0:18:33.30,Default,,0,0,0,,[scoffs] You don't have the brain\Nof a genius, Watterson.
+Dialogue: 0,0:18:33.38,0:18:34.70,Default,,0,0,0,,We'll see about that.
+Dialogue: 0,0:18:34.82,0:18:37.78,Default,,0,0,0,,Come on, Brain,\Nshow Principal Brown what you can do.
+Dialogue: 0,0:18:37.86,0:18:38.74,Default,,0,0,0,,[huffs and puffs]
+Dialogue: 0,0:18:42.70,0:18:45.18,Default,,0,0,0,,What the-- What is wrong with you?
+Dialogue: 0,0:18:45.34,0:18:47.94,Default,,0,0,0,,-I meant do an equation or something.\N-Oh!
+Dialogue: 0,0:18:48.02,0:18:49.66,Default,,0,0,0,,[Principal Brown groaning]
+Dialogue: 0,0:18:50.10,0:18:51.34,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:18:55.50,0:18:57.70,Default,,0,0,0,,I always pictured it a little smaller.
+Dialogue: 0,0:18:57.78,0:18:59.14,Default,,0,0,0,,I've been working out.
+Dialogue: 0,0:18:59.22,0:19:01.34,Default,,0,0,0,,[humming]
+Dialogue: 0,0:19:01.42,0:19:03.50,Default,,0,0,0,,Hey, dudes, want some popcorn?
+Dialogue: 0,0:19:03.74,0:19:05.98,Default,,0,0,0,,Dad, can I borrow Mom's car tonight?
+Dialogue: 0,0:19:06.06,0:19:08.10,Default,,0,0,0,,Sure, son. Anything you like.
+Dialogue: 0,0:19:08.42,0:19:11.58,Default,,0,0,0,,Man, my Dad is a righteous dude.
+Dialogue: 0,0:19:16.50,0:19:18.26,Default,,0,0,0,,Mom?
+Dialogue: 0,0:19:18.34,0:19:19.74,Default,,0,0,0,,What's going on here?
+Dialogue: 0,0:19:19.82,0:19:22.62,Default,,0,0,0,,Oh! Well,\Nthis is your new brother. Rockwin.
+Dialogue: 0,0:19:23.26,0:19:24.18,Default,,0,0,0,,'Sup?
+Dialogue: 0,0:19:24.78,0:19:25.62,Default,,0,0,0,,You're kidding, right?
+Dialogue: 0,0:19:25.70,0:19:29.94,Default,,0,0,0,,Come on. Let's just all give it a try.\NJust for a moment.
+Dialogue: 0,0:19:30.02,0:19:30.86,Default,,0,0,0,,[starts humming nervously]
+Dialogue: 0,0:19:34.46,0:19:36.22,Default,,0,0,0,,It's not working!
+Dialogue: 0,0:19:36.30,0:19:39.30,Default,,0,0,0,,-[sighs] You're right. It's not--\N-Just a minute!
+Dialogue: 0,0:19:39.42,0:19:41.42,Default,,0,0,0,,[hums a tune]
+Dialogue: 0,0:19:41.78,0:19:43.34,Default,,0,0,0,,No, it's not working.
+Dialogue: 0,0:19:43.42,0:19:46.46,Default,,0,0,0,,[increasingly squeaky voice]\NI miss Darwin so much!
+Dialogue: 0,0:19:46.54,0:19:47.86,Default,,0,0,0,,[all sigh in repetition]
+Dialogue: 0,0:19:53.86,0:19:55.66,Default,,0,0,0,,-All right! It was me!\N-What?
+Dialogue: 0,0:19:55.74,0:19:58.38,Default,,0,0,0,,It was me who filled out\NDarwin's aptitude test.
+Dialogue: 0,0:19:58.50,0:20:00.38,Default,,0,0,0,,I found it on the TV guide.
+Dialogue: 0,0:20:00.46,0:20:02.78,Default,,0,0,0,,I should be the one who gets taken away.
+Dialogue: 0,0:20:02.86,0:20:04.86,Default,,0,0,0,,So Darwin's not a genius?
+Dialogue: 0,0:20:04.94,0:20:07.06,Default,,0,0,0,,No. I am.
+Dialogue: 0,0:20:07.18,0:20:08.42,Default,,0,0,0,,[doorbell rings]
+Dialogue: 0,0:20:09.74,0:20:11.34,Default,,0,0,0,,Darwin!
+Dialogue: 0,0:20:11.42,0:20:12.46,Default,,0,0,0,,Hello.
+Dialogue: 0,0:20:12.54,0:20:14.38,Default,,0,0,0,,We believe this is yours.
+Dialogue: 0,0:20:14.46,0:20:15.74,Default,,0,0,0,,[all cheering]
+Dialogue: 0,0:20:15.86,0:20:17.38,Default,,0,0,0,,-Welcome back, buddy.\N-We missed you so much.
+Dialogue: 0,0:20:17.46,0:20:19.74,Default,,0,0,0,,Don't ever go away again.
+Dialogue: 0,0:20:19.82,0:20:22.98,Default,,0,0,0,,What a conveniently happy ending.
+Dialogue: 0,0:20:23.06,0:20:24.50,Default,,0,0,0,,[male voice] Not so fast.
+Dialogue: 0,0:20:24.58,0:20:28.10,Default,,0,0,0,,-[all gasp]\N-Hey! I said it was a happy ending!
+Dialogue: 0,0:20:28.22,0:20:29.98,Default,,0,0,0,,You still owe us one genius.
+Dialogue: 0,0:20:30.06,0:20:30.90,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:20:30.98,0:20:33.26,Default,,0,0,0,,Well, it's obvious\Nhe didn't take that test.
+Dialogue: 0,0:20:34.74,0:20:35.94,Default,,0,0,0,,But someone in this house did,
+Dialogue: 0,0:20:36.02,0:20:38.70,Default,,0,0,0,,and this warrant says that\Nwe get to take that person away.
+Dialogue: 0,0:20:40.82,0:20:42.30,Default,,0,0,0,,Who is it?
+Dialogue: 0,0:20:47.26,0:20:48.26,Default,,0,0,0,,[clears throat]
+Dialogue: 0,0:20:48.54,0:20:49.86,Default,,0,0,0,,I know who it is.
+Dialogue: 0,0:20:49.94,0:20:51.74,Default,,0,0,0,,[gasps] Be quiet!
+Dialogue: 0,0:20:51.82,0:20:54.18,Default,,0,0,0,,Don't listen to him.\NHe's insane in the membrane.
+Dialogue: 0,0:20:54.26,0:20:55.66,Default,,0,0,0,,Don't worry. I know what I'm doing.
+Dialogue: 0,0:20:55.74,0:20:58.26,Default,,0,0,0,,No, you don't! You're stupid!\NWe've established that!
+Dialogue: 0,0:20:58.34,0:21:00.82,Default,,0,0,0,,-Let the brain speak.\N-[gasps]
+Dialogue: 0,0:21:00.94,0:21:03.82,Default,,0,0,0,,[heart beats]
+Dialogue: 0,0:21:07.66,0:21:08.90,Default,,0,0,0,,[burps]
+Dialogue: 0,0:21:10.34,0:21:11.26,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:21:11.34,0:21:14.22,Default,,0,0,0,,The person who took the test was...
+Dialogue: 0,0:21:14.30,0:21:15.26,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:21:17.86,0:21:18.74,Default,,0,0,0,,-Him!\N-Uh?
+Dialogue: 0,0:21:18.82,0:21:20.06,Default,,0,0,0,,-Rocky?\N-Me?
+Dialogue: 0,0:21:22.18,0:21:23.30,Default,,0,0,0,,Oh...
+Dialogue: 0,0:21:23.46,0:21:24.86,Default,,0,0,0,,Yeah, I took that test.
+Dialogue: 0,0:21:24.94,0:21:28.14,Default,,0,0,0,,Then get your suitcase.\NYou're coming to the Research Center.
+Dialogue: 0,0:21:28.22,0:21:30.78,Default,,0,0,0,,What, you mean, like, for free?
+Dialogue: 0,0:21:30.86,0:21:32.18,Default,,0,0,0,,Well, of course.
+Dialogue: 0,0:21:32.26,0:21:34.70,Default,,0,0,0,,Uh, definitely beats my parents' place.
+Dialogue: 0,0:21:34.82,0:21:37.06,Default,,0,0,0,,Oh, and I'm gonna need a hot tub, too,
+Dialogue: 0,0:21:37.14,0:21:39.46,Default,,0,0,0,,'cause I do most of my thinking\Nin the bath.
+Dialogue: 0,0:21:39.54,0:21:41.30,Default,,0,0,0,,-See ya, Rocky!\N-Bye, Rocky.
+Dialogue: 0,0:21:41.38,0:21:42.34,Default,,0,0,0,,Bye!
+Dialogue: 0,0:21:42.42,0:21:45.46,Default,,0,0,0,,That was really smart, Brain.\NDarwin's back home.
+Dialogue: 0,0:21:45.54,0:21:46.58,Default,,0,0,0,,Can I come home, too?
+Dialogue: 0,0:21:46.66,0:21:49.18,Default,,0,0,0,,Are you kidding me?\NGet in there, little dude.
+Dialogue: 0,0:21:49.26,0:21:50.18,Default,,0,0,0,,Woo-hoo!
+Dialogue: 0,0:21:50.50,0:21:51.38,Default,,0,0,0,,High five!
+Dialogue: 0,0:21:54.10,0:21:55.74,Default,,0,0,0,,Oh, and a pepperoni pizza?
+Dialogue: 0,0:21:55.82,0:21:57.70,Default,,0,0,0,,{\i1}Then will you solve the equation?{\i0}
+Dialogue: 0,0:21:57.78,0:21:59.14,Default,,0,0,0,,Yeah, yeah.
+Dialogue: 0,0:21:59.74,0:22:00.94,Default,,0,0,0,,After my pedicure.
+Dialogue: 0,0:22:01.02,0:22:02.34,Default,,0,0,0,,[theme music playing]

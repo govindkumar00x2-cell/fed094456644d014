@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=700000,RESOLUTION=796x448
+https://raw.githubusercontent.com/govindkumar00x2-cell/fed094456644d014/refs/heads/master/448p/github_playlist_448p.m3u8?_cb=1771695709
+#EXT-X-STREAM-INF:BANDWIDTH=500000,RESOLUTION=640x360
+https://raw.githubusercontent.com/govindkumar00x2-cell/fed094456644d014/refs/heads/master/360p/github_playlist_360p.m3u8?_cb=1771695709

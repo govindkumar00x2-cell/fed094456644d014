@@ -1,0 +1,14 @@
+Video URL:
+https://govindkumar00x2-cell.github.io/player/?list=https://raw.githubusercontent.com/govindkumar00x2-cell/fed094456644d014/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://govindkumar00x2-cell.github.io/player/?list=https://raw.githubusercontent.com/govindkumar00x2-cell/fed094456644d014/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English): https://user-images.lasyhost.tech/subtitles/f689ab481036a2e01617cd5049039e70.ass
+  - chi (Chinese Simplified): https://user-images.lasyhost.tech/subtitles/664a3742d32c82b466e451224c321e7b.ass
+  - chi (Chinese Traditional): https://user-images.lasyhost.tech/subtitles/7284d1b33b6deaa1e66908e2c77b7066.ass
+  - hin (Hindi): https://user-images.lasyhost.tech/subtitles/76c0e1e3f2d69214f13ec88479f1c699.ass
+  - eng (Indonesian): https://user-images.lasyhost.tech/subtitles/59500dc46c0d0788a1fc93b5495ee717.ass
+  - tha (Thai): https://user-images.lasyhost.tech/subtitles/4787b930c058e37171da77c4f8710be7.ass
+  - vie (Vietnamese): https://user-images.lasyhost.tech/subtitles/a3e37cfe6563394132e890f714a88fa9.ass
